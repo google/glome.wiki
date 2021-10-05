@@ -1,5 +1,22 @@
 # Meeting notes
 
+## 2021-10-05
+
+*  **How would MPA work?**
+   - Right now we expect a single service key. For MPA we would require multiple keys.
+   - The easy way: Prefix the tag. The messy way: Try all the keys. You can be explicit about which keys have been accepted and which haven't for debugging
+   - The slightly more sophisticated way: Assign some weights to the keys. People keys would have smaller weights for n out of m, service key would have unilateral trust.
+   - The hard part: If your N is sufficiently high you need to type multiple keys. You could XOR all of them. But then you have no debugging.
+   - The challenge can be shared with whomever and is not dependent on the service's public key.
+   - Tricky: Currently we encode which key we expect. Make a leap of faith. Version the keyset? It's mostly about debugging, you could just ignore the key indicator.
+   - PAM can have arbitrary number of prompts, so can provide feedback of what is accepted or not.
+*  **Future of glome-login**: Make we could statically link the PAM module into a small wrapper that provides glome-login without actually relying on a PAM stack.
+*  **GitHub Source of Truth**: We are going to try again. Maybe we should update README internally (or externally?) about how to make contributions.
+*  **Topic to discuss next time**:
+   - **Java and Python**: Tests were broken in Python, that was the only reason that was touched.
+   - **User guide and binary releases**
+   - **Adding GLOME to Debian/nixos**
+
 ## 2021-07-27
 
 *  **How to do meeting notes?**: We're using the GitHub wiki. But it turns out that these pages do not make it into the main git repository. This is in contrast to GitHub Pages, which use a branch in the main repository.
