@@ -9,7 +9,9 @@
 *  **Key format proposal**:
    - Should this look like SSH authorized keys?
 *  **Multi-party approval proposal**:
-   - 
+   - Piotr has a draft proposal.
+   - How do I figure out as the prod-oncaller if the key is supported or not? Without additional context, you can't.
+   - Explicit mode can provide explicit feedback.
 
 ## 2021-10-05
 
