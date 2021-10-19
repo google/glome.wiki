@@ -1,5 +1,16 @@
 # Meeting notes
 
+## 2021-10-19
+
+*  **Copybara**:
+   - No update. Pointing back to the meeting notes of the last meeting.
+*  **glib dependency**:
+   - We are trying to get rid of it.
+*  **Key format proposal**:
+   - Should this look like SSH authorized keys?
+*  **Multi-party approval proposal**:
+   - 
+
 ## 2021-10-05
 
 *  **How would MPA work?**
