@@ -12,6 +12,11 @@
    - Piotr has a draft proposal.
    - How do I figure out as the prod-oncaller if the key is supported or not? Without additional context, you can't.
    - Explicit mode can provide explicit feedback.
+*  **User guide**:
+   - Automated releases: How about we do binary releases on GitHub?
+   - Crazy idea: Have a server implementation in Javascript that's self-contained and can be run in the browser.
+   - Downstream NixOS/Debian
+   - Actually telling them how to use it
 
 ## 2021-10-05
 
