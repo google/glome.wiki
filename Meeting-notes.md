@@ -1,5 +1,19 @@
 # Meeting notes
 
+## 2021-11-03
+
+*  General disappointment about the CLI/library being written in C because of dynamic memory allocation
+*  Key configuration format
+   - Urgently: Settle on a stable config file format.
+   - Command-line likely needs to accept the same kind of format.
+   - A single public key is also a valid config file, which is neat.
+   - Proposal ([#109](https://github.com/google/glome/pull/109)) specifies options as key/value pairs. SSH has comma-separated options. Current proposal has optional space separated key/value pairs and then key type and key. Top-level (newline) vs. within line (space) vs. options (comma)? Should we follow SSH's lead here? But SSH also supports spaces in options and uses quoting.
+   - How about we ban `'` and `"` so that we are backwards-compatible?
+   - Reading the room: Let's go with commas.
+   - `foo <key type> <base64>[<comment>]`
+   - Do we ever want to store anything else than keys? Yes, we need options on keys. Currently we do not have any global configuration, everything is per key.
+   - Maybe we could use the flagfile approach where flags are loaded from a file first and then flags from the command-line? Wouldn't that be underspecified for key options as well?
+
 ## 2021-10-19
 
 *  **Copybara**:
