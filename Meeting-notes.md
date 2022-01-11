@@ -1,5 +1,26 @@
 # Meeting notes
 
+## 2022-01-11
+
+*  Valentin's two PRs:
+   -  [Simple INI parser](https://github.com/google/glome/pull/112) (no review yet, Piotr is happy to take a look)
+   -  [Same logic for PAM and the login binary](https://github.com/google/glome/pull/111) (Markus did a first pass)
+     +  Current approach: Passing around function pointers, alternatively we could do a simple fake PAM header
+*  Complexity of a new configuration format was sort of rejected internally to unblock the migration
+*  Interest in breakglass/MPA?
+   -  Maybe long-term
+   -  Piotr is still working on a proposal, wants to finish that over the weekend (including the XOR compression of the authcode)
+*  Releases: can we make one?
+   -  Piotr volunteers to write a user guide when we have one
+   -  v0.1: minimal set of steps to make this work
+      +  Set up glome-login and generating authcodes on the command-line
+      +  CLI supports login thanks to Valentin!
+      +  Docs within the release?
+      +  What binaries would we need? Piotr wants an easy experimentation environment. This might or might not be Docker-based.
+      +  Build vs. experimental setup docs
+      +  Maybe run a telnet service in the Docker container
+   -  Valentin's plan for this year: unify the flag handling and introduce long flags
+
 ## 2021-11-03
 
 *  General disappointment about the CLI/library being written in C because of dynamic memory allocation
