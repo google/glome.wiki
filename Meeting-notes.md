@@ -2,11 +2,11 @@
 
 ## 2022-02-04
 
-*  Valentin contributed Docker code and documentation. \o/
-*  Piotr will now write missing documentation.
+* Valentin contributed Docker code and documentation. \o/
+* Piotr will now write missing documentation.
    -  Getting started guide with just the CLI
-*  Fixing Matrix room permissions.
-*  Once we have the getting started guide we can tag the release?
+* Fixing Matrix room permissions.
+* Once we have the getting started guide we can tag the release?
    -  Wait for Valentin's refactoring to land (which is close now)
    -  Markus to work on the public key format PR again - [RfD 002](https://github.com/google/glome/pull/109)
       +  Let's not have 32 raw bytes for the public key
@@ -16,15 +16,15 @@
       +  Public key as an attribute, weight, prefix/URL/URI (manual-approval://username/v1/...?) - but nothing really cares about it except for escaping
       +  We are assuming that it's a URI in some legacy tools
       +  PR #111 will allow an empty string (the "delroth" case)
-*  Do we have any opinion on the server example PR?
-  -  Definitely not ready for merging. Markus gave up on it after spending some more time on it.
-  -  Markus is not a believer in turnkey solutions.
-  -  Previous state had an authorizer that could be written in Lua.
-  -  The current state shells out to an authorizer that's a configurable binary.
-  -  Expect an authentication in front.
-  -  Authenticated principal and whatever is in the action.
-  -  Enterprise deployments will fork anyway.
-*  Markus is torn on example code in the main repository.
+* Do we have any opinion on the server example PR?
+  - Definitely not ready for merging. Markus gave up on it after spending some more time on it.
+  - Markus is not a believer in turnkey solutions.
+  - Previous state had an authorizer that could be written in Lua.
+  - The current state shells out to an authorizer that's a configurable binary.
+  - Expect an authentication in front.
+  - Authenticated principal and whatever is in the action.
+  - Enterprise deployments will fork anyway.
+* Markus is torn on example code in the main repository.
   -  We should make it clear what's intended for production use and what's an example.
   -  An `examples` directory would be obvious enough.
   -  Eventually we should talk about why more Rust-y/functional approaches are not supported but Python and Java are.
