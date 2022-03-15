@@ -1,5 +1,24 @@
 # Meeting notes
 
+## 2022-03-15
+
+* Documentation is still pending.
+* Piotr wrote a short spec for multi-party support.
+  + Backwards compatibility: n=1 is a special case of multi-party.
+  + Keys would have weights. With no annotation the weight is 1. Default threshold is 1.
+  + Client would prompt for authcode until the threshold is met.
+  + Authcode, optionally with a space and a comma list of keyids.
+  + We could try all keys, implications for brute-force attacks but this should be fine with a small number of keys.
+  + Authcodes can be XORed together. If an authcode matches, it subtracts the weight of the key.
+  + Unknown keys cannot be part of an XORed code.
+  + The compact version is mostly useful if you cannot copy'n'paste.
+  + We can do the MPA without the XORed authcode first.
+  + Keyset ID in the challenge request? Require the key ID in the authcode? That would allow us to distinguish invalid authcode from unknown key.
+  + For the KVM case it makes sense to have only a single challenge URL with a QR code.
+  + We might want to indicate the keyset by commit/CL number.
+  + Print multiple URLs when the URL field is set on the key.
+* glome-js would be a good idea.
+
 ## 2022-02-04
 
 * Valentin contributed Docker code and documentation. \o/
