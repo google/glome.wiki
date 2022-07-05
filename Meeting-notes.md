@@ -1,5 +1,18 @@
 # Meeting notes
 
+## 2022-07-05
+
+* README.md rewrite is getting there.
+* Users can see different prompts depending on which implementation they use:
+  + `glome-login` uses `Obtain the one-time authorization code from:\n%s%s`
+  + `pam_glome` uses `GLOME link: %s%s`
+  + Piotr's suggestion is to unify that and make it configurable. That could replace the `url-prefix` option.
+* Once these two changes are in, we should finally tag the current release.
+* Short discussion about introducing a KDF. We agreed that it is not necessary.
+* PR review
+  + https://github.com/google/glome/pull/102 is cancelled.
+  + https://github.com/google/glome/pull/109 is still being worked on.
+
 ## 2022-03-15
 
 * Documentation is still pending.
