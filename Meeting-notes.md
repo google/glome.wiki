@@ -1,5 +1,32 @@
 # Meeting notes
 
+## 2022-11-10
+
+* Discussion of open Pull Requests
+  + PR #131: Rename url-prefix to prompt
+    - Dropping the entire parsing vs. that being a bigger change: The PR was about changing the name and there should be a separate PR for dropping the parsing.
+    - Do we want people to paste in arbitrary strings that just happen to end in a GLOME challenge or should we accept just the GLOME part in the first place?
+    - Take whatever you got as the login string.
+  + PR #109: Public key format at rest  
+    - No time to work on this.
+* Discussion of a new language for the CLI
+  - We don't have embedded dependency constraints for the CLI vs the login binary/PAM
+  - Consensus that Go would be an acceptable choice
+  - How much ongoing development do we expect in the CLI?
+  - Public key at rest, e.g. PEM-encoded private keys would need to go into the CLI
+  - vvidic is happy to work on C code and OpenSSL dependency can provide PEM
+* Debian release cycle
+  - We should probably upload something now.
+* Blockers for the release
+  - Documentation
+    + Piotr has some dusty changes on his laptop for the documentation
+  - Config changes should land first
+  - Release a 0.9
+    + PAM module
+    + CLI
+    + login binary
+  - For Debian three different binary packages, maybe without automatic addition to the PAM stack - vvidic to do the first stab
+
 ## 2022-07-05
 
 * README.md rewrite is getting there.
