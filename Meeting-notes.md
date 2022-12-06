@@ -1,5 +1,19 @@
 # Meeting notes
 
+## 2022-12-06
+
+* There are some concerns about dropping the version prefix on PR #131. We are going back in time on that PR.
+  - There are concerns around how to handle the next version of the protocol when we remove /v1/ from the challenge.
+  - We are also making url-prefix an alias to prompt and make url-prefix a hidden, undocumented feature.
+* pkern@ reviewed vvidic@'s [Debian packaging](https://people.debian.org/~vvidic/glome/) and sent a patch with some suggestions.
+  - We will need manpages for Debian.
+  - It might be useful to generate them from Markdown.
+  - We might also want a glome-protocol(7) linking to glome(1) and others.
+* Discussion about semver and soversions. semver allows breaking changes within 0.*.
+  - semver would mandate 0.1.0 as the first version.
+* Can we drop Java support?
+  - Send a PR and we discuss it there.
+
 ## 2022-11-10
 
 * Discussion of open Pull Requests
