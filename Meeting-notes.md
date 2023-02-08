@@ -1,5 +1,27 @@
 # Meeting notes
 
+## 2023-02-08
+
+* Discussion of l9i@'s PRs:
+  - Most important part was to reintroduce the /v1/ prefix, which has now been done (i.e. reverted)
+  - Who is going to fix the Java/Go/Python libraries?
+    + l9i@ is in favor of nuking Java.
+    + Maybe Java doesn't even need an update. But we might want it in the future for an Android app. 
+    + There was an API misuse issue with X25519. But we might be using Tink now. But then Tink seems to have [no plans to support X25519](https://github.com/google/tink/issues/130).
+  - Yet another PR waiting for l9i@ to review protocol changes: [PR #102](https://github.com/google/glome/pull/102).
+    + We can make it a v1 change, but there is a breaking change in the message action: Slashes will need to be encoded.
+    + We are still using the 7bit prefix, but just for key IDs - not for public key prefixes.
+* There is a release milestone that has issues assigned to it.
+* AI(pkern): Reply to [#60](https://github.com/google/glome/issues/60).
+* AI(markusrudy & pkern): Review l9i@'s two PRs. 
+* AI(l9i): Review [PR #102](https://github.com/google/glome/pull/102).
+* Once those AIs are done, we tag the release.
+* l9i@ still wants to address URL -> challenge in Go. We should have the same test vectors in Go as well as C.
+  + It cannot be done mechanical because sometimes "url" actually make sense.
+* We still reserve ourselves the right to break the API with the 0.x release.
+* AI(l9i): Drop Java for now (it will live on in the git history) and fix Go.
+* It's not worth rewriting the CLI right now.
+
 ## 2022-12-06
 
 * There are some concerns about dropping the version prefix on PR #131. We are going back in time on that PR.
