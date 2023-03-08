@@ -1,5 +1,21 @@
 # Meeting notes
 
+## 2023-03-08
+
+* Meeting time conversation:
+  - First Thursday of the month, 11 am Berlin time
+  - Next time will be Easter Thursday though, so this might still get moved around
+* l9i@'s AIs:
+  - Reviewing Markus' proposal for /v2/
+    + There is still a pending local cosmetic change not pushed yet
+    + What would be the meaning of prefix7? Only an index.
+    + Is the first bit still meaningful? Yes. But maybe we should drop prefix1 and move to a prefix8. 127 indices should be fine, even Google can count.
+    + There is still the nice property that you can get prefixes from just a key without versioning.
+    + We should mostly distinguish between first byte is an index or prefix of a public key.
+    + Fun fact: The [highest bit of the last byte of a public key does not matter](https://cs.opensource.google/go/x/crypto/+/refs/tags/v0.7.0:curve25519/curve25519_test.go;drc=05595931fe9d3f8894ab063e1981d28e9873e2cb;l=96).
+  - README to review.
+  - Java deletion PR for grabs.
+
 ## 2023-02-08
 
 * Discussion of l9i@'s PRs:
