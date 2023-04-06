@@ -1,5 +1,19 @@
 # Meeting notes
 
+## 2023-04-06
+
+* Followup on AIs:
+  - /v2/ proposal has been reviewed, Markus is still unhappy with the overall conclusion
+    + Encoded tagging is mildly inconvenient, but you need some encoding to put it into the hashing function; basically tag the suffix of the URI
+    + PR is fine as-is, we are tagging the encoded version of the hostid/hostid-type/action triplet
+    + Still needs to be implemented
+  - README is still open.
+  - Super-linter:
+    + Linters should always have formatters.
+    + We'd need to reformat the Markdown.
+    + Some GitHub linters have a suggestion mode.
+* We should be able to tag the release once Markus' PR is in.
+
 ## 2023-03-08
 
 * Meeting time conversation:
