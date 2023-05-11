@@ -12,7 +12,7 @@
   - [#161](https://github.com/google/glome/issues/161) is being actively worked on
   - [#126](https://github.com/google/glome/issues/126) requires some Markdown fixes before closing
   - [#100](https://github.com/google/glome/issues/100) does not block the release
-  - [#63](https://github.com/google/glome/issues/100) will be addressed as part of [#161]((https://github.com/google/glome/issues/161)
+  - [#63](https://github.com/google/glome/issues/100) will be addressed as part of [#161](https://github.com/google/glome/issues/161)
 * No other release blockers.
 
 ## 2023-04-06
