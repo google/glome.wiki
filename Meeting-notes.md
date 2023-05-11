@@ -1,5 +1,20 @@
 # Meeting notes
 
+## 2023-05-11
+
+* PRs review
+  - [login/v2 implementation for Go PR](https://github.com/google/glome/pull/162) in review; waiting for the approval
+  - [dropping super-linter PR](https://github.com/google/glome/pull/151) in favour of reopening [markdownlint presubmit PR](https://github.com/google/glome/pull/147)
+    + individual presubmits should give more predictable results
+    + we should avoid introducing formatting linters that do not have matching formatters
+  - [Glome Go server PR](https://github.com/google/glome/pull/57) is nearly 3 years old; we can close it since we are moving with v2
+* Issues review
+  - [#161](https://github.com/google/glome/issues/161) is being actively worked on
+  - [#126](https://github.com/google/glome/issues/126) requires some Markdown fixes before closing
+  - [#100](https://github.com/google/glome/issues/100) does not block the release
+  - [#63](https://github.com/google/glome/issues/100) will be addressed as part of [#161]((https://github.com/google/glome/issues/161)
+* No other release blockers.
+
 ## 2023-04-06
 
 * Followup on AIs:
