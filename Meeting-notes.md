@@ -1,5 +1,14 @@
 # Meeting notes
 
+## 2023-06-06
+
+* Trying to recover state after a long time of no meetings.
+* [#100](https://github.com/google/glome/issues/100) (closed PR) had some checkboxes, which should have been in an issue.
+  - RFD001 still needs to be folded into the protocol docs.
+  - Support for Go is there. Login is not implemented in Python. (Only on delroth's GitHub.)
+  - C is hard. Probably not getting to this before August. Markus had some draft code and Valentin could take a look at it. We don't need to preserve backwards compatibility there.
+* [#126](https://github.com/google/glome/issues/126) (README) is done.
+
 ## 2023-05-11
 
 * PRs review
