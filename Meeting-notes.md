@@ -1,6 +1,6 @@
 # Meeting notes
 
-## 2023-06-06
+## 2023-07-06
 
 * Trying to recover state after a long time of no meetings.
 * [#100](https://github.com/google/glome/issues/100) (closed PR) had some checkboxes, which should have been in an issue.
