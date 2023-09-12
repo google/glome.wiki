@@ -1,5 +1,15 @@
 # Meeting notes
 
+## 2023-09-12
+
+* Open PRs:
+  - [Luke's INI parser for Go GLOME login](https://github.com/google/glome/pull/169) (needed internally)
+    + Piotr asks if it's valid TOML. It probably... isn't. Because strings are quoted.
+    + We could use a subset?
+    + We should at least document why we didn't use another parser for this and rolled out own.
+* Code on the C implementation of the protocol is definitely lost.
+  - Markus will write up a first PR by end of this week, i.e. by 2023-09-15.
+
 ## 2023-07-06
 
 * Trying to recover state after a long time of no meetings.
