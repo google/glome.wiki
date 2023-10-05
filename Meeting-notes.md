@@ -1,5 +1,19 @@
 # Meeting notes
 
+## 2023-10-05
+
+* Markus has landed the C PR.
+  - The in-tree Go server implementation only supports /v1/ - despite the login implementation already existing for /v1/.
+* The Go server has some assumptions around authorization that are not portable.
+  - No additional context.
+  - Maybe there should be an OPA implementation to actually reason properly about authorization contexts.
+* For C we are there.
+* Should we just tag a v0.1?
+  - Markdown stuff - glome-login protocol description is /v1/ right now
+  - There should at least be some disclaimer at the top if it's out of date and we want to tag it
+  - Markus will finish the doc rewrite and then Markus will do the honors
+* https://github.com/google/glome/pull/169 status: Only a description change left, @pkern to ping the author again.
+
 ## 2023-09-12
 
 * Open PRs:
