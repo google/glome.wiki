@@ -1,5 +1,18 @@
 # Meeting notes
 
+## 2024-01-11
+
+* Philipp is probably going to approve [#172](https://github.com/google/glome/pull/172) (dependabot) soon.
+* After the release is before the release:
+  - Leftover code from the old login protocol (e.g. Go cleanups)
+  - Philipp to talk to Luke about one straggler platform inside Google
+* Should there be OpenSSL-style encrypted private keys for the CLI?
+  - Sounds like a good idea for additional security, especially if we were to use OpenSSL and could use other credential storage options
+  - Maybe another opportunity for Rust; Markus' branch had an example of a CLI as well already
+  - Discussion about FIPS compliance
+  - Tink actually does have a Rust port: https://github.com/project-oak/tink-rust/
+  - Let's try Rust and Markus will try to work on it
+
 ## 2023-10-05
 
 * Markus has landed the C PR.
