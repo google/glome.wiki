@@ -1,5 +1,13 @@
 # Meeting notes
 
+## 2024-03-21
+
+* Rollouts of new versions are in progress, which means less reliance on /v1/ support in login eventually. (We can already assume that clients can all use the /v2/ protocol.)
+* [Valentin uploaded GLOME to Debian](https://tracker.debian.org/pkg/glome). 🥳 
+* Rust [PR #175](https://github.com/google/glome/pull/175):
+  - We are in agreement that we should abstract away from a) low-level u8 arrays and b) dependent crates like Dalek, and implement our own trait for the functionality we rely on.
+  - Markus will take another look at the code.
+
 ## 2024-01-11
 
 * Philipp is probably going to approve [#172](https://github.com/google/glome/pull/172) (dependabot) soon.
