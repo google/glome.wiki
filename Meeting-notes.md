@@ -1,5 +1,12 @@
 # Meeting notes
 
+## 2024-06-20
+
+* [PR #176](https://github.com/google/glome/pull/176): @burgerdev to review once more after the meeting.
+* Man pages: pandoc and using Markdown
+* GLOME server in Go PR from 4 years ago: should probably be closed
+* CLI can already generate tags on the command line. @vvidic wrote a [test for Debian with expect](https://salsa.debian.org/debian/glome/-/blob/main/debian/tests/login?ref_type=heads#L22) that uses it.
+
 ## 2024-03-21
 
 * Rollouts of new versions are in progress, which means less reliance on /v1/ support in login eventually. (We can already assume that clients can all use the /v2/ protocol.)
