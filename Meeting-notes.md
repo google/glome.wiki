@@ -1,5 +1,10 @@
 # Meeting notes
 
+## 2024-10-11
+
+* @burgerdev to close [PR #57](https://github.com/google/glome/pull/57).
+* @burgerdev still wants to write a CLI in Rust, using clap. Discussion of Rust's properties ensued.
+
 ## 2024-06-20
 
 * [PR #176](https://github.com/google/glome/pull/176): @burgerdev to review once more after the meeting.
